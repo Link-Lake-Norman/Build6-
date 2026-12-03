@@ -146,6 +146,22 @@ export default function Build6DifferenceAndWorkshops() {
 
         <div className={styles.fullProgram}>
           <div>
+            <span className={styles.optionalTag}>NEW ONLINE WORKSHOP</span>
+            <h3>Behavioral Economics & Responsible AI in Careers</h3>
+            <p>
+              A 6-session online workshop on the decision traps that shape
+              careers in an AI world — present bias, loss aversion, choice
+              overload, defaults, and social norms — and the Try-First
+              approach that keeps AI from replacing the practice that builds
+              skill. Ends with the Build6 Certified: Behavioral Economics
+              &amp; Responsible AI in Careers certification.
+            </p>
+          </div>
+          <a className={styles.cta} href="/workshops/behavioral-economics-ai">View the course &amp; enroll</a>
+        </div>
+
+        <div className={styles.fullProgram}>
+          <div>
             <span className={styles.optionalTag}>FULL PROGRAM</span>
             <h3>BUILD6™ Six-Stage Experience</h3>
             <p>
@@ -161,3 +177,4 @@ export default function Build6DifferenceAndWorkshops() {
     </section>
   );
 }
+
