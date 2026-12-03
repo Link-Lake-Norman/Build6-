@@ -1,3 +1,4 @@
+// Build6 course page — live on build6.education via the Vercel Git connection (Dec 3, 2026).
 import type { Metadata } from "next";
 import SponsorBanner from "../../components/SponsorBanner";
 import SiteHeader from "../../components/SiteHeader";
