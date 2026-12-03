@@ -1,8 +1,8 @@
-# Future Ready™
+# Build6™
 
 Discover Purpose. Build Skills. Launch Your Future.
 
-Future Ready™ is a workforce readiness ecosystem designed to help students discover their purpose, build essential skills, explore career pathways, connect with mentors, gain real-world experience, and launch their future.
+Build6™ is a workforce readiness ecosystem designed to help students discover their purpose, build essential skills, explore career pathways, connect with mentors, gain real-world experience, and launch their future.
 
 ## Platform
 
